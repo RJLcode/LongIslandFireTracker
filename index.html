@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NY Working Fires</title>
+<title>Long Island Fire Tracker</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
 :root{--bg:#0d0f14;--surface:#161a22;--surface2:#1e2330;--border:#2a3045;--accent:#e8500a;--blue:#2e75b6;--text:#e8eaf0;--text2:#8a93a8;--green:#22c55e;--yellow:#f59e0b;--red:#ef4444;}
@@ -101,9 +101,12 @@ a{color:var(--accent);}
   <div class="hdr">
     <div class="fi">🔥</div>
     <div class="ht">
-      <h1>New York Working Fires</h1>
-      <p>Volunteer Fire Departments · Incident Tracker</p>
-    </div>
+      <h1>Long Island Fire Tracker</h1>
+
+```
+</div>
+```
+
   </div>
   <div class="hdr-right">
     <div class="county-sw">
@@ -120,7 +123,7 @@ a{color:var(--accent);}
   <button onclick="showTab('heatmap',this)">🌡️ Heatmap</button>
   <button onclick="showTab('departments',this)">🏠 Departments</button>
   <button onclick="showTab('inprogress',this)">⚡ In Progress</button>
-  <button onclick="showTab('update',this)">✏️ Update Data</button>
+  <button onclick="showTab('update',this)">🔒 Update Data</button>
 </nav>
 <main>
 <!-- OVERVIEW -->
@@ -198,7 +201,7 @@ a{color:var(--accent);}
     <h2 style="font-size:1rem;margin-bottom:8px">How to Update Fire Data</h2>
     <p style="font-size:.82rem;color:var(--text2);line-height:1.7">All data is embedded in <code style="background:var(--surface2);padding:2px 6px;border-radius:3px">index.html</code>. To update: open GitHub → click <code>index.html</code> → ✏️ Edit → Ctrl+F to find the department → update the monthly array → Commit.</p>
     <ol style="font-size:.82rem;color:var(--text2);line-height:2.2;margin:12px 0 0 20px">
-      <li>Note new fires</li>
+      <li>Visit the fire department website and note new fires by department and month</li>
       <li>Open GitHub → <code style="background:var(--surface2);padding:2px 5px;border-radius:3px">index.html</code> → ✏️ Edit</li>
       <li>Ctrl+F → search department name (e.g. <code style="background:var(--surface2);padding:2px 5px;border-radius:3px">720 Hempstead</code>)</li>
       <li>Update the 12-number monthly array for the year</li>
@@ -222,7 +225,7 @@ a{color:var(--accent);}
   </div>
 </div>
 </main>
-<footer>NY Working Fires Tracker</footer>
+<footer>Long Island Fire Tracker · Robert Leone</footer>
 
 <script>
 const MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -285,6 +288,14 @@ function mkChart(id,cfg){
 }
 
 function showTab(name,btn){
+  if(name==='update'){
+    if(sessionStorage.getItem('updateUnlocked')!=='yes'){
+      var code=prompt('Enter passcode to access Update Data:');
+      if(code===null)return;
+      if(code!=='3165'){alert('Incorrect passcode.');return;}
+      sessionStorage.setItem('updateUnlocked','yes');
+    }
+  }
   document.querySelectorAll('.tab').forEach(function(p){p.classList.remove('active');});
   document.querySelectorAll('nav button').forEach(function(b){b.classList.remove('active');});
   document.getElementById('tab-'+name).classList.add('active');

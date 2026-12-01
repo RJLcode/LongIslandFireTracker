@@ -12,6 +12,11 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v2.4.1] — 2026-12-01
+
+- Fixed the page scrolling sideways on iPhone after rotating between portrait and landscape. Charts kept their old width after the rotation and pushed the chart cards past the screen edge; chart cards now shrink to fit the screen
+- Footer is smaller and shorter, and iOS no longer enlarges the page's text in landscape
+
 ## [v2.4.0] — 2026-11-19
 
 - In Progress: a partial month no longer skews the numbers. "Pace vs" and "vs Historical Avg" now compare at the same point in the month (for example Nov 1–19 against 19/30 of last November), and Projected Full Year counts the partial month as fires so far plus the historical average for the days left. The month projection card now follows the data's last update date, not today's date. On the chart, the partial month's projection shows as a faded bar behind the solid yellow bar

@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v2.4.1**
+**Current version: v2.4.2**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -37,6 +37,10 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 | **In Progress** | Live-year tracking with pace indicator (on track / ahead / behind last year, compared at the same point in the year), current month projection (fires so far plus the historical average for the days left), projected full-year totals based on historical averages, and range comparison against historical min/avg/max. A month still in progress (data updated before the month's last day) is shown in yellow on the charts and table |
 | **Records** | All-time records for the county, individual departments, and each calendar month |
 | **Compare** | Side-by-side year-to-year comparison with monthly and battalion/division breakdowns |
+
+## Data accuracy
+
+Unofficial counts compiled from publicly available reports. Data may be incomplete or revised, and a fire can be counted for more than one department. Not affiliated with any fire department or county agency. The same note appears in the site footer.
 
 ## Data format
 

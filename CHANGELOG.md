@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v2.4.2] — 2026-12-06
+
+- Added a data accuracy note to the footer and README: counts are unofficial, may be incomplete or revised, a fire can count for more than one department, and the site is not affiliated with any fire department or county agency
+
 ## [v2.4.1] — 2026-12-01
 
 - Fixed the page scrolling sideways on iPhone after rotating between portrait and landscape. Charts kept their old width after the rotation and pushed the chart cards past the screen edge; chart cards now shrink to fit the screen

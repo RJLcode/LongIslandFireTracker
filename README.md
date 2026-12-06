@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v2.4.3**
+**Current version: v2.4.4**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -34,7 +34,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 | **Battalions/Divisions** | Fire totals broken down by battalion or division, filterable by year, with monthly breakdown charts and a summary table |
 | **Monthly Grid** | Full county monthly fire grid by year with an Avg row; secondary grid filterable by battalion/division — both grids highlight the current month and include the year in progress as a highlighted row, with an unfinished month in yellow |
 | **Departments** | Sortable, searchable department table with per-year totals, averages, trends, peak years, and zero-fire year counts |
-| **In Progress** | Live-year tracking with pace indicator (on track / ahead / behind last year, compared at the same point in the year), current month projection (fires so far plus the historical average for the days left), projected full-year totals based on historical averages, and range comparison against historical min/avg/max. A month still in progress (data updated before the month's last day) is shown in yellow on the charts and table |
+| **In Progress** | Live-year tracking with pace indicator (on track / ahead / behind last year, compared at the same point in the year), current month projection (fires so far plus the historical average for the days left), projected full-year totals based on historical averages, and range comparison against historical min/avg/max. A month still in progress (data updated before the month's last day) is shown in yellow on the charts and table. The projected year-end bar shows the fires so far as a solid fill inside the projection |
 | **Records** | All-time records for the county, individual departments, and each calendar month |
 | **Compare** | Side-by-side year-to-year comparison with monthly and battalion/division breakdowns |
 

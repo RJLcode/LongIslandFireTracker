@@ -12,6 +12,11 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v2.4.4] — 2026-12-06
+
+- In Progress tab: the projected year-end bar now shows the fires so far as a solid fill, with the rest of the projection transparent above it
+- In Progress tab: the Min/Avg/Max line chart key now includes the yellow in-progress month entry
+
 ## [v2.4.3] — 2026-12-06
 
 - The data accuracy note is now a "Data note" link in the footer, next to License, that opens the note in a popup. The footer is back to two lines on phones

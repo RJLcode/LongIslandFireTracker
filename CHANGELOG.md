@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v2.4.3] — 2026-12-06
+
+- The data accuracy note is now a "Data note" link in the footer, next to License, that opens the note in a popup. The footer is back to two lines on phones
+
 ## [v2.4.2] — 2026-12-06
 
 - Added a data accuracy note to the footer and README: counts are unofficial, may be incomplete or revised, a fire can count for more than one department, and the site is not affiliated with any fire department or county agency

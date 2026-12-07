@@ -21,6 +21,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - The battalion share, average monthly pattern and stacked battalion charts left the Overview. Battalion breakdowns stay on the Battalions/Divisions tab
 - Charts no longer lose their spacing when they are redrawn
 - Clicking a chart legend no longer hides lines or bars. Every series stays visible
+- Record tiles no longer show an orange outline when tapped or hovered
 - The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division
 
 ## [v2.5.1] — 2026-12-06

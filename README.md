@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v2.4.4**
+**Current version: v2.5.0**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -23,7 +23,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
 - `index.html` — the dashboard application
 - `fires.json` — the data file loaded by the dashboard
-- `fire-details.json` — date and street for each fire behind the monthly counts (not yet used by the dashboard)
+- `fire-details.json` — date and street for each fire behind the counts, loaded for the fire lists
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
 ## Tabs
@@ -36,6 +36,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 | **Monthly Grid** | Full county monthly fire grid by year with an Avg row; secondary grid filterable by battalion/division — both grids highlight the current month and include the year in progress as a highlighted row, with an unfinished month in yellow |
 | **Departments** | Sortable, searchable department table with per-year totals, averages, trends, peak years, and zero-fire year counts |
 | **In Progress** | Live-year tracking with pace indicator (on track / ahead / behind last year, compared at the same point in the year), current month projection (fires so far plus the historical average for the days left), projected full-year totals based on historical averages, and range comparison against historical min/avg/max. A month still in progress (data updated before the month's last day) is shown in yellow on the charts and table. The projected year-end bar shows the fires so far as a solid fill inside the projection |
+| **Fire lists** | Click any underlined fire count to see the date and street of each fire behind it. This works on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables, and on the In Progress month charts. Lists covering several departments are grouped by department, and a department's full year is grouped by month. Long lists scroll inside the popup, and on phones the list opens as a panel from the bottom of the screen. A \* marks counts where the source lists fewer fires than it counts. County-wide year totals don't open a list |
 | **Records** | All-time records for the county, individual departments, and each calendar month |
 | **Compare** | Side-by-side year-to-year comparison with monthly and battalion/division breakdowns |
 

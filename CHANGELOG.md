@@ -12,6 +12,14 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v2.5.0] — 2026-12-06
+
+- Fire lists: clicking a fire count opens the date and street of each fire behind it, on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables and the In Progress month charts
+- Lists for several departments are grouped by department, a department's year is grouped by month, and long lists scroll inside the popup
+- On phones the list opens as a panel from the bottom of the screen
+- A * marks counts where the source lists fewer fires than it counts, with a "2 of 3 fires listed" note in the list
+- Fires with a date but no address show "Address not listed"
+
 ## [v2.4.4] — 2026-12-06
 
 - In Progress tab: the projected year-end bar now shows the fires so far as a solid fill, with the rest of the projection transparent above it

@@ -12,11 +12,6 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
-## [v3.0.1] — 2026-12-07
-
-### Changed
-- Chart legends no longer hide or show lines and bars when clicked. Every series stays visible.
-
 ## [v3.0.0] — 2026-12-06
 
 - New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)
@@ -25,6 +20,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Clicking a month bar or a department's count on the Overview opens its fire list
 - The battalion share, average monthly pattern and stacked battalion charts left the Overview. Battalion breakdowns stay on the Battalions/Divisions tab
 - Charts no longer lose their spacing when they are redrawn
+- Clicking a chart legend no longer hides lines or bars. Every series stays visible
 
 ## [v2.5.1] — 2026-12-06
 

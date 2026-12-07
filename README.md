@@ -23,6 +23,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
 - `index.html` — the dashboard application
 - `fires.json` — the data file loaded by the dashboard
+- `fire-details.json` — date and street for each fire behind the monthly counts (not yet used by the dashboard)
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
 ## Tabs
@@ -74,6 +75,18 @@ Each department entry under `years` uses a 12-number monthly array (January thro
 "720 Hempstead": [1, 2, 0, 1, 0, 3, 1, 1, 2, 4, 0, 2]
 ```
 
+### fire-details.json
+
+Lists each fire behind the counts in `fires.json`, by county, year and department. Each entry is `["MM-DD", "street"]`. Only street names are kept, never house numbers.
+
+```json
+"720 Hempstead": [["11-11", "Duryea Place"], ["11-26", "Kensington Court"]]
+```
+
+- Day `00` means the source gave no day.
+- An empty street means the source listed no address for that fire.
+- The number of entries for each department and month always matches `fires.json`.
+
 ## Updating data
 
 1. Open `fires.json` in GitHub.
@@ -82,7 +95,7 @@ Each department entry under `years` uses a 12-number monthly array (January thro
 4. Update `metadata.last_updated` to the actual date of the last data entry.
 5. Commit the change.
 
-Data-only updates to `fires.json` can be committed directly to `main`.
+Data-only updates to `fires.json` can be committed directly to `main`. When counts change, update `fire-details.json` to match.
 
 On load, the dashboard validates `fires.json` (department names matching between `departments` and `years`, and each monthly array having exactly 12 numeric values) and shows a dismissible warning banner — plus a `console.warn` — if anything doesn't match, since a mismatched name or bad value otherwise fails silently by reading as 0.
 

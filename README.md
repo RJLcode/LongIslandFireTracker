@@ -84,8 +84,8 @@ Lists each fire behind the counts in `fires.json`, by county, year and departmen
 ```
 
 - Day `00` means the source gave no day.
-- An empty street means the source listed no address for that fire.
-- The number of entries for each department and month always matches `fires.json`.
+- An empty street means the source listed a date but no address.
+- A department and month never has more entries than its count in `fires.json`. It can have fewer when the source counts more fires than it lists, so the dashboard should mark those months as incomplete.
 
 ## Updating data
 

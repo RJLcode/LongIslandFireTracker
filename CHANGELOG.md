@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v2.5.1] — 2026-12-06
+
+- The first month or year column on the Monthly Grid, Battalions/Divisions and Trends tables is no longer gray and left-aligned like a name column
+
 ## [v2.5.0] — 2026-12-06
 
 - Fire lists: clicking a fire count opens the date and street of each fire behind it, on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables and the In Progress month charts

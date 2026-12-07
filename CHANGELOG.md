@@ -12,6 +12,11 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.1] — 2026-12-07
+
+### Changed
+- Chart legends no longer hide or show lines and bars when clicked. Every series stays visible.
+
 ## [v3.0.0] — 2026-12-06
 
 - New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)

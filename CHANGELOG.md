@@ -12,6 +12,15 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.0] — 2026-12-06
+
+- New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)
+- Night and day themes with a sun/moon switch. The choice is remembered, and the first visit follows the device setting
+- New Overview: the year so far with a progress bar toward the projected year end, the change against last year at the same point, four stat cards, the year by month, most active departments, annual totals and recent fires. A year picker shows past years
+- Clicking a month bar or a department's count on the Overview opens its fire list
+- The battalion share, average monthly pattern and stacked battalion charts left the Overview. Battalion breakdowns stay on the Battalions/Divisions tab
+- Charts no longer lose their spacing when they are redrawn
+
 ## [v2.5.1] — 2026-12-06
 
 - The first month or year column on the Monthly Grid, Battalions/Divisions and Trends tables is no longer gray and left-aligned like a name column

@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v2.5.1**
+**Current version: v3.0.0**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -26,11 +26,15 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 - `fire-details.json` — date and street for each fire behind the counts, loaded for the fire lists
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
+## Layout and themes
+
+A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting.
+
 ## Tabs
 
 | Tab | Description |
 |-----|-------------|
-| **Overview** | A strip showing the current year's fires so far compared with last year at the same point (click it to open In Progress), summary stat cards, annual totals bar chart, battalion/division share donut, average monthly pattern, and stacked-by-division chart |
+| **Overview** | The year so far with a progress bar toward the projected year end and the change against last year at the same point, four stat cards (month so far, last year's total, annual average, peak year), the year by month with projected months and the historical average, the most active departments, annual totals, and the latest fires. A year picker shows any past year |
 | **Trends** | Year-over-year line and bar charts, battalion average bar chart, and a detailed annual trends table; the annual totals line chart includes the current in-progress year as a dashed, yellow-highlighted point labeled "(YTD)" to distinguish it from completed years |
 | **Battalions/Divisions** | Fire totals broken down by battalion or division, filterable by year, with monthly breakdown charts and a summary table |
 | **Monthly Grid** | Full county monthly fire grid by year with an Avg row; secondary grid filterable by battalion/division — both grids highlight the current month and include the year in progress as a highlighted row, with an unfinished month in yellow |

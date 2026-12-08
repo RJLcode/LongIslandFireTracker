@@ -269,7 +269,7 @@ applyTheme((function(){try{var s=localStorage.getItem('lift-theme');if(s==='day'
 
 // Department logos, only for departments on the Overview's Most active list and the department records tiles. Files are in logos/, keyed by department code.
 var LOGO={'720':'hempstead','700':'elmont','3-2-0':'brentwood','1-10-0':'wyandanch','210':'freeport','200':'baldwin','630':'massapequa','850':'portwashington','120':'floralpark','1-1-0':'amityville','1-8-0':'northbabylon','3-1-0':'bayshore','3-7-0':'centralislip','5-27-0':'davispark','6-2-0':'riverhead'};
-function dLogo(n,cls){var f=LOGO[String(n||'').split(' ')[0]];return f?'<img class="dlogo'+(cls?' '+cls:'')+'" src="logos/'+f+'.png" alt="" loading="lazy" decoding="async">':''}
+function dLogo(n,cls){if(!n)return '';var f=LOGO[String(n).split(' ')[0]]||'firehouse';return f?'<img class="dlogo'+(cls?' '+cls:'')+'" src="logos/'+f+'.png" alt="" loading="lazy" decoding="async">':''}
 </script>
 </body>
 </html>

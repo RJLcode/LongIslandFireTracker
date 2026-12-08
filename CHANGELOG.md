@@ -23,7 +23,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Clicking a chart legend no longer hides lines or bars. Every series stays visible
 - On phones and narrow windows, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name
 - Department logos beside the names in the Overview's Most active list and on the Department Records tiles, for the departments that appear there
-- Added the Elmont logo, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one
+- Added the Elmont, Brentwood and Wyandanch logos, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one
 - Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
 - Record tiles no longer show an orange outline when tapped or hovered
 - The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division

@@ -22,6 +22,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Charts no longer lose their spacing when they are redrawn
 - Clicking a chart legend no longer hides lines or bars. Every series stays visible
 - On phones and narrow windows, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name
+- Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
 - Record tiles no longer show an orange outline when tapped or hovered
 - The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division
 

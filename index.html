@@ -193,7 +193,7 @@ new MutationObserver(function(){if(FD)requestAnimationFrame(markIncomplete)}).ob
 function fDate(f){return MO[f.mo]+(f.day?' '+f.day:'')}
 function fItem(f,showDept){return '<li><span class="fdt">'+fDate(f)+'</span><span>'+(showDept?'<b>'+esc(cleanDept(f.dept))+'</b><br>':'')+(f.street?esc(f.street):'<i class="fna">Address not listed</i>')+'</span></li>'}
 function fBody(p){var L=fList(p),ex=fExpected(p),h='',depts={};L.forEach(function(f){(depts[f.dept]=depts[f.dept]||[]).push(f)});var dk=Object.keys(depts);
-if(!p.dept&&dk.length>1){dk.sort(function(a,b){return depts[b].length-depts[a].length||a.localeCompare(b)});dk.forEach(function(k){h+='<h3>'+esc(cleanDept(k))+' &middot; '+depts[k].length+'</h3><ul>'+depts[k].map(function(f){return fItem(f,false)}).join('')+'</ul>'})}
+if(!p.dept&&dk.length>1&&p.m!=null){h='<ul>'+L.map(function(f){return fItem(f,true)}).join('')+'</ul>'}else if(!p.dept&&dk.length>1){dk.sort(function(a,b){return depts[b].length-depts[a].length||a.localeCompare(b)});dk.forEach(function(k){h+='<h3>'+esc(cleanDept(k))+' &middot; '+depts[k].length+'</h3><ul>'+depts[k].map(function(f){return fItem(f,false)}).join('')+'</ul>'})}
 else if(p.m==null){MO.forEach(function(_,mi){var g=L.filter(function(f){return f.mo===mi});if(g.length)h+='<h3>'+MOF[mi]+' &middot; '+g.length+'</h3><ul>'+g.map(function(f){return fItem(f,false)}).join('')+'</ul>'})}
 else h='<ul>'+L.map(function(f){return fItem(f,false)}).join('')+'</ul>';
 if(!L.length)h='<p class="fnote">No addresses are listed for these fires.</p>';else if(L.length<ex)h+='<p class="fnote"><span class="flinc">*</span> '+L.length+' of '+ex+' fires listed in the source.</p>';return h}

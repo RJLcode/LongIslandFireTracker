@@ -143,4 +143,4 @@ This project is **proprietary and not open source**. No part of the source code,
 
 Logos are only kept for departments that show up in the Overview's Most active list (current year) or on the Department Records tiles. They were taken from each department's own website and saved as 128 px PNGs in `logos/`. After each monthly update, check both places for departments that have no logo yet, then add the file and its code to the `LOGO` map in index.html.
 
-A department without a logo in the map shows a generic firehouse icon (`logos/firehouse.png`) instead. Bellerose (village, code 100) uses it for now because its site has no logo.
+Not found yet: Bellerose (village, code 100), which has no logo on its site. A department without a logo shows its name alone.

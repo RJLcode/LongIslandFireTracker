@@ -28,7 +28,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
 ## Layout and themes
 
-A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting.
+A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name.
 
 ## Tabs
 

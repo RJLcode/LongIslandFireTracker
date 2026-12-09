@@ -18,6 +18,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Tapping a department's Total in the Departments table lists all of its fires, grouped by year
 - The Best Yr column is now Highest Yr, and shows the most recent year when years tie
 - The Overview's Peak year and the Records tab also pick the most recent year when years tie
+- The Records tab's All-Time Total and Most Fires All-Time tiles include the year in progress. The other Records tiles use completed years only
 
 ## [v3.0.1] — 2026-12-09
 

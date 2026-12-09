@@ -28,7 +28,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Added the Elmont, Bellerose, Brentwood and Wyandanch logos, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one
 - Replaced the Bay Shore, Amityville, Central Islip, North Babylon and Riverhead logos with sharper ones on clear backgrounds
 - New Fire map tab: each department's area is shaded by its fire count, darker for more fires, for one year or all years. Tap an area, or pick a department from the Find list, to see its count, open its fire list or jump to its row on the Departments tab. Areas come from Census village and hamlet boundaries, so they are close to the fire districts but not exact
-- Added logos for 56 more Nassau departments, taken from their websites or Facebook profile pictures. They show in the Most active list, on the Records tiles and in the Fire map
+- Added logos for 57 more Nassau departments, taken from their websites or Facebook profile pictures. They show in the Most active list, on the Records tiles and in the Fire map
 - Bay Shore is now spelled with a space (it was "Bayshore") in the data and everywhere on the site
 - Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
 - Record tiles no longer show an orange outline when tapped or hovered

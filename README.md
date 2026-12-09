@@ -24,6 +24,9 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 - `index.html` — the dashboard application
 - `fires.json` — the data file loaded by the dashboard
 - `fire-details.json` — date and street for each fire behind the counts, loaded for the fire lists
+- `map.json` — department shapes for the Fire map tab, loaded when the tab is opened
+- `tools/build-map.py` — rebuilds `map.json` from Census boundary files
+- `logos/` — department patches
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
 ## Layout and themes
@@ -38,6 +41,7 @@ A sidebar lists the sections on wider screens. On phones a tab bar at the bottom
 | **Trends** | Year-over-year line and bar charts, battalion average bar chart, and a detailed annual trends table; the annual totals line chart includes the current in-progress year as a dashed, yellow-highlighted point labeled "(YTD)" to distinguish it from completed years |
 | **Battalions/Divisions** | Fire totals broken down by battalion or division, filterable by year, with monthly breakdown charts and a summary table |
 | **Monthly Grid** | Full county monthly fire grid by year with an Avg row; secondary grid filterable by battalion/division — both grids highlight the current month and include the year in progress as a highlighted row, with an unfinished month in yellow |
+| **Fire map** | A map of the county with each department's area shaded by its fire count, darker for more fires. A year picker shows one year or all years together, and the legend splits departments into five shades. Tap or click an area to see the department and its count, then **See fires** to open its fire list for that year. Areas come from Census village and hamlet boundaries, so they are close to the fire districts but not exact. Departments with no matching Census area are named under the map. On phones it is under More |
 | **Departments** | Sortable, searchable department table with per-year totals, averages, trends, peak years, and zero-fire year counts |
 | **In Progress** | Live-year tracking with pace indicator (on track / ahead / behind last year, compared at the same point in the year), current month projection (fires so far plus the historical average for the days left), projected full-year totals based on historical averages, and range comparison against historical min/avg/max. A month still in progress (data updated before the month's last day) is shown in yellow on the charts and table. The projected year-end bar shows the fires so far as a solid fill inside the projection. The Department Breakdown table can be sorted by year total, latest month, above historical average, historical average, name, or battalion/division |
 | **Department logos** | Department patches appear beside the names in the Overview's Most active list and on the Department Records tiles. Only those departments have logos, kept in `logos/` and keyed by department code in the `LOGO` map in index.html. A department without a logo shows its name alone |
@@ -92,6 +96,12 @@ Lists each fire behind the counts in `fires.json`, by county, year and departmen
 - Day `00` means the source gave no day.
 - An empty street means the source listed a date but no address.
 - A department and month never has more entries than its count in `fires.json`. It can have fewer when the source counts more fires than it lists, so the dashboard should mark those months as incomplete.
+
+### map.json
+
+Department shapes for the Fire map tab, one object per county: `w` and `h` (the SVG size), `land` (the county outline as an SVG path), `deps` (department name → SVG path) and `none` (departments with no shape). Department names must match `fires.json`.
+
+The shapes are built by `tools/build-map.py` from the U.S. Census Bureau's 2023 cartographic boundary files for places and county subdivisions (public domain). Each department gets the Census villages and hamlets named for it, plus a hand-picked list for departments with other names (Lawrence-Cedarhurst, the Great Neck departments, Roslyn and so on). Places left over go to the nearest department in the same county. Rerun the script if a department is added or renamed.
 
 ## Updating data
 

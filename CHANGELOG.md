@@ -14,8 +14,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ## [v3.0.2] — 2026-12-09
 
-- Tapping a department's Total in the Departments table lists all of its fires across the completed years, grouped by year
+- The Departments table has a yellow column for the year in progress, and Total includes it. Avg, Trend, Highest Yr and Zero Yrs still use completed years only
+- Tapping a department's Total in the Departments table lists all of its fires, grouped by year
 - The Best Yr column is now Highest Yr, and shows the most recent year when years tie
+- The Overview's Peak year and the Records tab also pick the most recent year when years tie
 
 ## [v3.0.1] — 2026-12-09
 

@@ -26,6 +26,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - The Most Consistent record now picks the steadiest department and reads "At least N fires every year since 2016" instead of "only 0 zero-fire year(s)"
 - The Nassau and Suffolk switch is now a small map of Long Island, with the selected county filled in. Suffolk is drawn shorter than its real length so the map stays compact and Nassau is easier to tap. Nassau's tap area is at least 44 px wide on phones
 - Added the Elmont, Bellerose, Brentwood and Wyandanch logos, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one
+- Replaced the Bay Shore logo with a cleaner one and cut the backgrounds from the Amityville, Central Islip, North Babylon and Riverhead logos, so every logo now sits on a clear background
 - Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
 - Record tiles no longer show an orange outline when tapped or hovered
 - The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division

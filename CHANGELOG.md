@@ -12,6 +12,40 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.0] — 2026-12-09
+
+- New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)
+- Night and day themes with a sun/moon switch. The choice is remembered, and the first visit follows the device setting
+- New Overview: the year so far with a progress bar toward the projected year end, the change against last year at the same point, four stat cards, the year by month, most active departments, annual totals and recent fires. A year picker shows past years
+- Clicking a month bar or a department's count on the Overview opens its fire list
+- The battalion share, average monthly pattern and stacked battalion charts left the Overview. Battalion breakdowns stay on the Battalions/Divisions tab
+- Charts no longer lose their spacing when they are redrawn
+- Clicking a chart legend no longer hides lines or bars. Every series stays visible
+- On phones and narrow windows, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name
+- Department logos beside the names in the Overview's Most active list, in the Recent fires list, in the Departments table and the In Progress Department Breakdown table, on the Department Records tiles and at the top of a single department's fire list
+- The Most Consistent record now picks the steadiest department and reads "At least N fires every year since 2016" instead of "only 0 zero-fire year(s)"
+- The Nassau and Suffolk switch is now a small map of Long Island, with the selected county filled in. Suffolk is drawn shorter than its real length so the map stays compact and Nassau is easier to tap. Nassau's tap area is at least 44 px wide on phones
+- Added the Elmont, Bellerose, Brentwood and Wyandanch logos, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one
+- Replaced the Bay Shore, Amityville, Central Islip, North Babylon and Riverhead logos with sharper ones on clear backgrounds
+- New Fire map tab: each department's area is shaded by its fire count, darker for more fires, for one year or all years. Tap an area, or pick a department from the Find list, to see its count, open its fire list or jump to its row on the Departments tab. Areas come from Census village and hamlet boundaries, so they are close to the fire districts but not exact
+- Added logos for 57 more Nassau departments and 94 more Suffolk departments, taken from their websites or Facebook profile pictures. They show in the Most active list, on the Records tiles and in the Fire map
+- Bay Shore is now spelled with a space (it was "Bayshore") in the data and everywhere on the site
+- Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
+- Record tiles no longer show an orange outline when tapped or hovered
+- The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division
+
+## [v2.5.1] — 2026-12-06
+
+- The first month or year column on the Monthly Grid, Battalions/Divisions and Trends tables is no longer gray and left-aligned like a name column
+
+## [v2.5.0] — 2026-12-06
+
+- Fire lists: clicking a fire count opens the date and street of each fire behind it, on the Monthly Grid, Battalions/Divisions, Departments, In Progress and Compare tables and the In Progress month charts
+- Lists for several departments are grouped by department, a department's year is grouped by month, and long lists scroll inside the popup
+- On phones the list opens as a panel from the bottom of the screen
+- A * marks counts where the source lists fewer fires than it counts, with a "2 of 3 fires listed" note in the list
+- Fires with a date but no address show "Address not listed"
+
 ## [v2.4.4] — 2026-12-06
 
 - In Progress tab: the projected year-end bar now shows the fires so far as a solid fill, with the rest of the projection transparent above it

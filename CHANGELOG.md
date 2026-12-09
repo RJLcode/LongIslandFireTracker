@@ -15,6 +15,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 ## [v3.0.1] — 2026-12-09
 
 - Switching counties keeps you on the tab you're viewing instead of going back to the Overview
+- On wider screens the sidebar shows the version next to the Data updated date
 
 ## [v3.0.0] — 2026-12-09
 

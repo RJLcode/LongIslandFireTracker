@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v3.0.0**
+**Current version: v3.0.1**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -31,7 +31,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
 ## Layout and themes
 
-A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in orange. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
+A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in orange. Switching counties keeps you on the tab you're viewing. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
 
 ## Tabs
 
@@ -153,4 +153,4 @@ This project is **proprietary and not open source**. No part of the source code,
 
 Every Nassau department has a logo except Floral Park Centre, South Floral Park, Meadowmere Park and Plandome, where no usable patch was found. Suffolk has logos for 102 of its 105 departments. East Hampton, Shelter Island and Shelter Island Heights have none yet, since no clean department patch was found.
 
-Logos come from each department's own website or, where the site had none, its Facebook profile picture. Each is cut from its background and saved as a PNG that fits in 128 px, in `logos/`. To add one, save the file there and add its department code to the `LOGO` map in index.html. Logo addresses end with the site version (for example `logos/freeport.png?v3.0.0`), so a replaced logo shows up for every visitor once the version is bumped. After each monthly update, check the Most active list and the Department Records tiles for Suffolk departments that still need a logo.
+Logos come from each department's own website or, where the site had none, its Facebook profile picture. Each is cut from its background and saved as a PNG that fits in 128 px, in `logos/`. To add one, save the file there and add its department code to the `LOGO` map in index.html. Logo addresses end with the site version (for example `logos/freeport.png?v3.0.1`), so a replaced logo shows up for every visitor once the version is bumped. After each monthly update, check the Most active list and the Department Records tiles for Suffolk departments that still need a logo.

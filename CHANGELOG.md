@@ -27,7 +27,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - The Nassau and Suffolk switch is now a small map of Long Island, with the selected county filled in. Suffolk is drawn shorter than its real length so the map stays compact and Nassau is easier to tap. Nassau's tap area is at least 44 px wide on phones
 - Added the Elmont, Bellerose, Brentwood and Wyandanch logos, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one
 - Replaced the Bay Shore, Amityville, Central Islip, North Babylon and Riverhead logos with sharper ones on clear backgrounds
-- New Fire map tab: each department's area is shaded by its fire count, darker for more fires, for one year or all years. Tap an area to see the department and open its fire list. Areas come from Census village and hamlet boundaries, so they are close to the fire districts but not exact
+- New Fire map tab: each department's area is shaded by its fire count, darker for more fires, for one year or all years. Tap an area, or pick a department from the Find list, to see its count, open its fire list or jump to its row on the Departments tab. Areas come from Census village and hamlet boundaries, so they are close to the fire districts but not exact
 - Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
 - Record tiles no longer show an orange outline when tapped or hovered
 - The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division

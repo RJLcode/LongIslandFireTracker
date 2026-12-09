@@ -151,6 +151,6 @@ This project is **proprietary and not open source**. No part of the source code,
 
 ## Department logos
 
-Every Nassau department has a logo except Floral Park Centre, South Floral Park, Meadowmere Park, Sea Cliff, Roosevelt and Plandome, where no usable patch was found. Suffolk only has logos for departments that have shown up on the Overview's Most active list or the Department Records tiles.
+Every Nassau department has a logo except Floral Park Centre, South Floral Park, Meadowmere Park, Sea Cliff and Plandome, where no usable patch was found. Suffolk only has logos for departments that have shown up on the Overview's Most active list or the Department Records tiles.
 
 Logos come from each department's own website or, where the site had none, its Facebook profile picture. Each is cut from its background and saved as a PNG that fits in 128 px, in `logos/`. To add one, save the file there and add its department code to the `LOGO` map in index.html. After each monthly update, check the Most active list and the Department Records tiles for Suffolk departments that still need a logo.

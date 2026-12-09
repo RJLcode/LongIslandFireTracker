@@ -12,11 +12,6 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
-## [v3.0.1] — 2026-12-09
-
-- The data note now says department patches belong to their departments and are shown for identification only
-- Logo addresses now include the site version, so a replaced logo loads fresh after each version bump instead of showing a saved copy
-
 ## [v3.0.0] — 2026-12-09
 
 - New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)
@@ -38,6 +33,8 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Fire lists for one month across several departments are in date order, with the department on each row. Lists for a whole year across departments stay grouped by department
 - Record tiles no longer show an orange outline when tapped or hovered
 - The In Progress Department Breakdown has a Sort menu: year total, latest month, above historical average, historical average, name, or battalion/division
+- The data note says department patches belong to their departments and are shown for identification only
+- Logo addresses include the site version, so a replaced logo loads fresh after a version bump instead of showing a saved copy
 
 ## [v2.5.1] — 2026-12-06
 

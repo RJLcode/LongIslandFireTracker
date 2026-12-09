@@ -31,7 +31,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
 ## Layout and themes
 
-A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in orange. Switching counties keeps you on the tab you're viewing. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
+A sidebar lists the sections on wider screens. On phones a tab bar at the bottom holds Overview, Live (In Progress), Trends and Grid, with the rest under More. The sun/moon button switches between night and day themes and remembers the choice in the browser (`lift-theme` in localStorage). The first visit follows the device's light or dark setting. On phones, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name. The county switch in the top bar is a small map of Long Island. Tap Nassau or Suffolk on the map to switch, and the selected county is filled in orange. Switching counties keeps you on the tab you're viewing. On wider screens the bottom of the sidebar shows the version and the Data updated date. Nassau's tap area reaches a little past the map's left edge and the county line so it's large enough to hit on a phone.
 
 ## Tabs
 

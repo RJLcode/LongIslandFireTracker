@@ -151,6 +151,6 @@ This project is **proprietary and not open source**. No part of the source code,
 
 ## Department logos
 
-Every Nassau department has a logo except Floral Park Centre, South Floral Park, Meadowmere Park and Plandome, where no usable patch was found. Suffolk has logos for 96 of its 105 departments. Fire Island Pines, Port Jefferson, Bridgehampton, East Quogue, Southold, East Hampton, Springs, Shelter Island and Shelter Island Heights have none yet, since no clean department patch was found.
+Every Nassau department has a logo except Floral Park Centre, South Floral Park, Meadowmere Park and Plandome, where no usable patch was found. Suffolk has logos for 102 of its 105 departments. East Hampton, Shelter Island and Shelter Island Heights have none yet, since no clean department patch was found.
 
 Logos come from each department's own website or, where the site had none, its Facebook profile picture. Each is cut from its background and saved as a PNG that fits in 128 px, in `logos/`. To add one, save the file there and add its department code to the `LOGO` map in index.html. After each monthly update, check the Most active list and the Department Records tiles for Suffolk departments that still need a logo.

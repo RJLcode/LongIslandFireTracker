@@ -12,6 +12,11 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.1] — 2026-12-09
+
+- The data note now says department patches belong to their departments and are shown for identification only
+- Logo addresses now include the site version, so a replaced logo loads fresh after each version bump instead of showing a saved copy
+
 ## [v3.0.0] — 2026-12-09
 
 - New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)

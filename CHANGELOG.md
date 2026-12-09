@@ -22,7 +22,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 - Charts no longer lose their spacing when they are redrawn
 - Clicking a chart legend no longer hides lines or bars. Every series stays visible
 - On phones and narrow windows, where the sidebar is hidden, the top bar shows "LI Fire Tracker" above the county name
-- Department logos beside the names in the Overview's Most active list, in the Departments table and the In Progress Department Breakdown table, on the Department Records tiles and at the top of a single department's fire list
+- Department logos beside the names in the Overview's Most active list, in the Recent fires list, in the Departments table and the In Progress Department Breakdown table, on the Department Records tiles and at the top of a single department's fire list
 - The Most Consistent record now picks the steadiest department and reads "At least N fires every year since 2016" instead of "only 0 zero-fire year(s)"
 - The Nassau and Suffolk switch is now a small map of Long Island, with the selected county filled in. Suffolk is drawn shorter than its real length so the map stays compact and Nassau is easier to tap. Nassau's tap area is at least 44 px wide on phones
 - Added the Elmont, Bellerose, Brentwood and Wyandanch logos, gave the Baldwin logo a clear background and replaced the Massapequa logo with a sharper one

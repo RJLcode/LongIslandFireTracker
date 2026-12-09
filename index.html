@@ -95,8 +95,10 @@ footer{border-top:1px solid var(--border);background:var(--bg);color:var(--text2
 .hint{font-size:12px;color:var(--text2);margin-top:8px}
 .tp{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:center;margin-top:12px;font-size:14px}
 .tp-v{font:700 16px var(--fd)}.tp-t{grid-column:1/-1;height:6px;border-radius:3px;background:var(--surface2)}.tp-t i{display:block;height:100%;border-radius:3px;background:var(--accent)}
-ul.rf{list-style:none}ul.rf li{display:grid;grid-template-columns:56px 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--surface2);font-size:14px}ul.rf li:first-child{border-top:0}
-ul.rf .fdt{font:700 14px var(--fd);color:var(--acc-tx)}.tag{color:var(--text2);font-size:11px}
+ul.rf{list-style:none}ul.rf li{display:grid;grid-template-columns:56px 32px 1fr;align-items:start;gap:10px;padding:10px 0;border-top:1px solid var(--surface2);font-size:14px}ul.rf li:first-child{border-top:0}
+ul.rf .rf-lg{display:flex;flex-direction:column;gap:4px}
+.rf .rf-lg .dlogo.sm{width:24px;height:24px;margin:0 auto}
+.rf .fdt{font:700 14px var(--fd);color:var(--acc-tx)}.tag{color:var(--text2);font-size:11px}
 /* phone tab bar and More sheet */
 nav.tabbar{display:none}
 #more-bd{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:205}
@@ -275,7 +277,7 @@ function ovSetYear(v){ovYr=+v;buildOverview()}
 function renderRecent(){var el=document.getElementById('ov-recent');if(!el)return;if(!FD){el.innerHTML='<p class="ss">Loading&hellip;</p>';return}
 var cc=FD.counties[curCounty]||{},all=[];Object.keys(cc).forEach(function(y){Object.keys(cc[y]).forEach(function(k){cc[y][k].forEach(function(e){if(e[0].slice(3)!=='00')all.push({y:+y,d:e[0],k:k,s:e[1]})})})});
 all.sort(function(a,b){return b.y-a.y||(b.d<a.d?-1:b.d>a.d?1:0)});var g=[],seen={};for(var i=0;i<all.length&&g.length<6;i++){var f=all[i],key=f.y+f.d+(f.s||'').split(' ').slice(0,2).join(' ');if(seen[key]&&f.s){seen[key].k.push(f.k);continue}var r={y:f.y,d:f.d,k:[f.k],s:f.s};g.push(r);if(f.s)seen[key]=r}
-el.innerHTML='<ul class="rf">'+g.map(function(r){var mo=+r.d.slice(0,2)-1;return '<li><span class="fdt">'+MO[mo]+' '+(+r.d.slice(3))+'</span><span><b>'+esc(r.k.map(shortDept).join(' & '))+'</b>'+(r.k.length>1?' <small class="tag">'+r.k.length+' depts</small>':'')+'<br><span class="ss">'+(r.s?esc(r.s):'Address not listed')+'</span></span></li>'}).join('')+'</ul>'}
+el.innerHTML='<ul class="rf">'+g.map(function(r){var mo=+r.d.slice(0,2)-1;return '<li><span class="fdt">'+MO[mo]+' '+(+r.d.slice(3))+'</span><span class="rf-lg">'+r.k.map(function(k){return dLogo(k,r.k.length>1?'sm':'')}).join('')+'</span><span><b>'+esc(r.k.map(shortDept).join(' & '))+'</b>'+(r.k.length>1?' <small class="tag">'+r.k.length+' depts</small>':'')+'<br><span class="ss">'+(r.s?esc(r.s):'Address not listed')+'</span></span></li>'}).join('')+'</ul>'}
 applyTheme((function(){try{var s=localStorage.getItem('lift-theme');if(s==='day'||s==='night')return s}catch(e){}return window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'day':'night'})(),false);
 
 // ---- Fire map: departments shaded by fire count. Shapes in map.json are built from Census community boundaries, so they are close to the fire districts but not exact.

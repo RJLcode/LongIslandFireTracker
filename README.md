@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v3.0.1**
+**Current version: v3.0.0**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -153,4 +153,4 @@ This project is **proprietary and not open source**. No part of the source code,
 
 Every Nassau department has a logo except Floral Park Centre, South Floral Park, Meadowmere Park and Plandome, where no usable patch was found. Suffolk has logos for 102 of its 105 departments. East Hampton, Shelter Island and Shelter Island Heights have none yet, since no clean department patch was found.
 
-Logos come from each department's own website or, where the site had none, its Facebook profile picture. Each is cut from its background and saved as a PNG that fits in 128 px, in `logos/`. To add one, save the file there and add its department code to the `LOGO` map in index.html. Logo addresses end with the site version (for example `logos/freeport.png?v3.0.1`), so a replaced logo shows up for every visitor once the version is bumped. After each monthly update, check the Most active list and the Department Records tiles for Suffolk departments that still need a logo.
+Logos come from each department's own website or, where the site had none, its Facebook profile picture. Each is cut from its background and saved as a PNG that fits in 128 px, in `logos/`. To add one, save the file there and add its department code to the `LOGO` map in index.html. Logo addresses end with the site version (for example `logos/freeport.png?v3.0.0`), so a replaced logo shows up for every visitor once the version is bumped. After each monthly update, check the Most active list and the Department Records tiles for Suffolk departments that still need a logo.

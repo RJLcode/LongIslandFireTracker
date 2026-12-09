@@ -12,7 +12,7 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
-## [v3.0.0] — 2026-12-06
+## [v3.0.0] — 2026-12-09
 
 - New design: sidebar navigation on wider screens, a bottom tab bar with a More menu on phones, and new type (Barlow Semi Condensed and Inter)
 - Night and day themes with a sun/moon switch. The choice is remembered, and the first visit follows the device setting

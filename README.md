@@ -1,6 +1,6 @@
 # Long Island Fire Tracker
 
-**Current version: v3.0.4**
+**Current version: v3.0.5**
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -27,8 +27,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 - `map.json` — department shapes for the Fire map tab, loaded when the tab is opened
 - `tools/build-map.py` — rebuilds `map.json` from Census boundary files
 - `logos/` — department patches
-- `stationops-on-dark.svg`, `stationops-on-light.svg` — StationOps logo in the sidebar, for the night and day themes
-- `stationops-tagline-on-dark.svg`, `stationops-tagline-on-light.svg` — StationOps logo with its tagline, in the footer on phones
+- `stationops-tagline-on-dark.svg`, `stationops-tagline-on-light.svg` — StationOps logo with its tagline, for the night and day themes
 - `manifest.webmanifest`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png` — home screen icon and name
 
 ## Layout and themes

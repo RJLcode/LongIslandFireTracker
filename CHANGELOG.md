@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.3] — 2026-12-21
+
+- The browser now checks the Chart.js file against a known fingerprint, so an altered copy from the CDN won't run
+
 ## [v3.0.2] — 2026-12-09
 
 - The Departments table has a yellow column for the year in progress, and Total includes it. Avg, Trend, Highest Yr and Zero Yrs still use completed years only

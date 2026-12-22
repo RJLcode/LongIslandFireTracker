@@ -12,6 +12,10 @@ This project follows [Semantic Versioning](https://semver.org/): `vMAJOR.MINOR.P
 
 ---
 
+## [v3.0.4] — 2026-12-22
+
+- Added "In collaboration with" and the StationOps logo, at the bottom of the sidebar on wider screens and in the footer on phones
+
 ## [v3.0.3] — 2026-12-21
 
 - The browser now checks the Chart.js file against a known fingerprint, so an altered copy from the CDN won't run

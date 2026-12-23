@@ -1,6 +1,8 @@
 # Long Island Fire Tracker
 
-**Current version: v3.0.6**
+**Current version: v3.0.7**
+
+> **This project has moved.** The live site is https://firetracker.stationops.io/ and updates now go to https://github.com/StationOperations/LongIslandFireTracker. In this repo, `index.html` only redirects to the new site, and the rest of this README describes the tracker as of v3.0.6.
 
 A static GitHub Pages dashboard for tracking Nassau and Suffolk County working fire counts by year, month, battalion/division, and department.
 
@@ -8,7 +10,7 @@ A static GitHub Pages dashboard for tracking Nassau and Suffolk County working f
 
 The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
-1. Open the live site in **Safari**: https://rjlcode.github.io/LongIslandFireTracker/
+1. Open the live site in **Safari**: https://firetracker.stationops.io/
 2. Tap the **Share** button (box with an arrow pointing up) in the Safari toolbar.
 3. Scroll down and tap **Add to Home Screen**.
 4. Edit the name if desired (e.g. "LI Fire Tracker"), then tap **Add**.
@@ -18,7 +20,7 @@ The dashboard can be installed on an iPhone or iPad as a full-screen web app:
 
 ## Links
 
-- **Live site:** https://rjlcode.github.io/LongIslandFireTracker/
+- **Live site:** https://firetracker.stationops.io/
 ## Files
 
 - `index.html` — the dashboard application
